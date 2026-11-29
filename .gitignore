@@ -1,0 +1,10 @@
+# Maven build output
+target/
+
+# Your private database settings (contains your password!)
+src/main/resources/db.properties
+
+# VS Code and other editor files
+.vscode/
+.idea/
+*.class
