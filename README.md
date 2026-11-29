@@ -113,7 +113,7 @@ mvn -q compile exec:java
 The first run downloads the MySQL driver, so it needs internet and may take a minute.
 The welcome menu then appears. Register a student, log in, and use the modules.
 
-## How the program works (for viva)
+## How the program works
 
 1. `Main` starts and checks the database connection.
 2. The student registers or logs in (`AuthService`).
